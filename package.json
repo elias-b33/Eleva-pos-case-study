@@ -1,0 +1,14 @@
+{
+  "name": "eleva-pos-case-study",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Architecture notes, benchmarks, and standalone TypeScript/Java 17 demos from Eleva POS.",
+  "engines": {
+    "node": ">=22.18.0"
+  },
+  "scripts": {
+    "test": "node --test examples/exact-money/money.test.ts examples/sqlite-ledger/ledger.test.ts examples/java-parity/parity.test.ts",
+    "test:parity": "node examples/java-parity/run-parity.ts"
+  }
+}
